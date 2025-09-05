@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jokes</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <div class="dev">
+        <form action="/submit" method="post">
+            <input id="Misc" type="submit" value="Misc" formaction="/misc">
+             <input id="Programming" type="submit" value="Programming" formaction="/Programming">
+              <input id="Dark" type="submit" value="Dark" formaction="/Dark">
+               <input id="Pun" type="submit" value="Pun" formaction="/Pun">
+                <input id="Spooky" type="submit" value="Spooky" formaction="/Spooky">
+        </form>
+
+       <h1>Joke of the Day</h1>
+<h3><%= cato %></h3>
+<% if(!joke) {%>
+    <p>SetUp : <%= setup %></p>
+    <p>Delivery : <%= delivery %></p>
+<% } else { %>
+    <p>Joke <%= joke %></p>
+<% } %>
+</div>
+        
+</body>
+</html>
